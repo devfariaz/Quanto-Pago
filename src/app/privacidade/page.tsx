@@ -98,6 +98,19 @@ export default function PrivacidadePage() {
           </p>
         </section>
       </main>
+
+      <footer className="border-t border-[#E7E5DC] py-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
+        © 2026 QuantoPago by{" "}
+        <a
+          href="https://sanctyxstudios.com.br/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-semibold text-[#1B4332] underline underline-offset-2 dark:text-emerald-400"
+        >
+          Sanctyx Studios
+        </a>
+        . Todos os direitos reservados.
+      </footer>
     </div>
   );
 }

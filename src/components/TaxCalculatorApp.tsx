@@ -507,14 +507,29 @@ export function TaxCalculatorApp() {
 
         {/* FOOTER MINIMALISTA */}
         <footer className="mt-auto border-t border-[#E7E5DC] bg-[#FAFAF7] py-7 dark:border-slate-800 dark:bg-[#0F172A]">
-          <div className="mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-3 px-5 text-xs text-slate-500 sm:flex-row sm:items-center md:px-8 dark:text-slate-400">
-            <p>
-              <strong className="font-serif text-sm text-[#1B4332] dark:text-emerald-400">
-                QuantoPago
-              </strong>{" "}
-              © 2026 · Ferramenta 100% gratuita, mantida por anúncios para custear o servidor e
-              manter as tabelas (LC 123/2006 e LC 214/2025) atualizadas. Consulte seu contador.
-            </p>
+          <div className="mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-4 px-5 text-xs text-slate-500 sm:flex-row sm:items-center md:px-8 dark:text-slate-400">
+            <div className="space-y-1">
+              <p>
+                © 2026{" "}
+                <strong className="font-serif text-sm text-[#1B4332] dark:text-emerald-400">
+                  QuantoPago
+                </strong>{" "}
+                by{" "}
+                <a
+                  href="https://sanctyxstudios.com.br/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-[#1B4332] underline decoration-[#1B4332]/40 underline-offset-2 hover:text-[#2D6A4F] dark:text-emerald-400 dark:decoration-emerald-400/40 dark:hover:text-emerald-300"
+                >
+                  Sanctyx Studios
+                </a>
+                . Todos os direitos reservados.
+              </p>
+              <p>
+                Ferramenta 100% gratuita, mantida por anúncios para custear o servidor e manter as
+                tabelas (LC 123/2006 e LC 214/2025) atualizadas. Consulte seu contador.
+              </p>
+            </div>
             <div className="flex flex-wrap items-center gap-4 font-medium text-[#1B4332] dark:text-emerald-400">
               <button
                 type="button"
